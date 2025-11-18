@@ -1,0 +1,13 @@
+# PowerShell script to run the example with environment variables
+# Copy this file to run-example.ps1 and add your credentials
+# Usage: .\run-example.ps1
+
+# Set your credentials here
+$env:OPAYO_VENDOR = "your-vendor"
+$env:OPAYO_USER = "your-user"
+$env:OPAYO_PASSWORD = "your-password"
+$env:OPAYO_START_DATE = "11/09/2025 00:00:00"
+$env:OPAYO_END_DATE = "11/09/2025 23:59:59"
+
+Write-Host "Running Opayo example..." -ForegroundColor Green
+go run example/main.go

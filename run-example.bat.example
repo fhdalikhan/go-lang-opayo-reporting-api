@@ -1,0 +1,12 @@
+@echo off
+REM Batch script to run the example with environment variables
+REM Copy this file to run-example.bat and add your credentials
+
+set OPAYO_VENDOR=your-vendor
+set OPAYO_USER=your-user
+set OPAYO_PASSWORD=your-password
+set OPAYO_START_DATE=11/09/2025 00:00:00
+set OPAYO_END_DATE=11/09/2025 23:59:59
+
+echo Running Opayo example...
+go run example/main.go

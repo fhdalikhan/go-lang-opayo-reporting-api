@@ -1,0 +1,14 @@
+#!/bin/bash
+# Bash script to run the example with environment variables
+# Copy this file to run-example.sh and add your credentials
+# Usage: ./run-example.sh
+
+# Set your credentials here
+export OPAYO_VENDOR="your-vendor"
+export OPAYO_USER="your-user"
+export OPAYO_PASSWORD="your-password"
+export OPAYO_START_DATE="11/09/2025 00:00:00"
+export OPAYO_END_DATE="11/09/2025 23:59:59"
+
+echo "Running Opayo example..."
+go run example/main.go
